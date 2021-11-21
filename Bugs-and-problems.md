@@ -14,10 +14,12 @@ https://stackoverflow.com/questions/48690984/portaudio-h-no-such-file-or-directo
 Use command
 + $ sudo apt install portaudio19-dev python3-pyaudio
 
-But have another bugs, though successfully install pyaduio
+ have another warning, but successfully install pyaduio
 ```
 ERROR: Failed building wheel for pyaudio
 ```
+In Ubuntu20.04 at this time, this module can be run correctly.
+
 
 
 
