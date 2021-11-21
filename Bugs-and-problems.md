@@ -20,6 +20,16 @@ ERROR: Failed building wheel for pyaudio
 ```
 In Ubuntu20.04 at this time, this module can be run correctly.
 
+# Bug about jack control
+## Description
+when running the speech_recognition module, we got an error like
+```
+cannot connect to server, jack control...
+```
+## Sovled
+Ignore it and just say...
+
+# Bug about
 
 
 
