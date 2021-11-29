@@ -27,7 +27,7 @@ when running the speech_recognition module, we got an error like
 cannot connect to server, jack control...
 ```
 ## Sovled
-Ignore it and just say...
+don't use real time transition, instead, save the video and then handle it
 
 # Bug about
 
