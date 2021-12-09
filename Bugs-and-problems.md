@@ -1,3 +1,24 @@
+# Bug about FIFO
+## Description
+there might be some history values left in FIFO
+## reason
+???
+## solved 
+remove FIFO and recreate it every time we want to receive commands from Gomoku or speech recognition module
+
+# Bug about LED
+## Description 
+both LED glows
+## solved
+clean up GPIO
+
+# Bug about output
+## Description
+multiple outputs of the terminal
+## reason
+multiple speech recognition running in the background at the same time
+
+
 #  Bug about pyaudio
 ## Description
 when installing pyaudio, we got error like this
